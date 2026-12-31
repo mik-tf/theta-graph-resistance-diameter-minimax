@@ -2,7 +2,7 @@
 title: "When does one long road dominate a network? An introduction to resistance diameter minimax on even Theta graphs under a unit budget"
 description: "A plain-language introduction to the paper: how to distribute wire conductance across parallel paths joining two hubs so that the worst-case electrical resistance between any two corners is as small as possible."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -25,7 +25,7 @@ header_title: "When does one long road dominate a network?"
 
 **Keywords.** Effective resistance; network design; Theta graphs; minimax optimization; phase transition.
 
-*Version 1.0, 2026-12-30. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25837463](https://doi.org/10.5281/zenodo.25837463). This text is licensed under CC BY 4.0.*
 
 # Two towns and a budget of copper {#sec.copper}
 

@@ -2,7 +2,7 @@
 title: "Exact Resistance Diameter Minimax and Phase Transition for Even Parallel Paths (Theta Graphs) Under a Unit Conductance Budget"
 description: "We determine the exact minimum resistance diameter of any generalized Theta graph with even branch lengths under a unit conductance budget. The solution exhibits a continuous first-derivative phase transition with a second-derivative jump across the Pythagorean hypersurface between balanced and dominant-branch regimes, and fails strictly for odd lengths."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 05C50 (primary); 05C12, 90C47, 94C15 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25837463](https://doi.org/10.5281/zenodo.25837463). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -314,7 +314,7 @@ This resolves the resistance-diameter minimization objective of Ghosh, Boyd, and
 
 The Lean 4 formalization (`lean/ThetaMinimax.lean`, audit interface `lean/Challenge.lean`, axiom check `lean/AxiomsCheck.lean`), exact zero-libm C99 solver (`code/certify_theta_minimax.c`, `code/run_c99_cert.sh`; GCC 15.2.0 and 13.3.0, `-std=c99`, `FMA=0`, `-O0 == -O2 == sanitized`), high-precision Python script (`code/verify.py`), and figure script (`code/make_figures.py`) reproduce `results/` and `figures/`. Run `make check`, `make c99`, `make lean` (`lake build` and `lake env leanchecker`), `make figures`, and `make pdf` from the repository root.
 
-The code and data are archived at https://github.com/mik-tf/theta-graph-resistance-diameter-minimax; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/theta-graph-resistance-diameter-minimax (DOI: 10.5281/zenodo.25837463).
 
 # Acknowledgements {#sec.ack .unnumbered}
 

@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30. (DOI to be added)
+Version 1.0.1, 2026-12-31. (DOI: [10.5281/zenodo.25837463](https://doi.org/10.5281/zenodo.25837463))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25837463.svg)](https://doi.org/10.5281/zenodo.25837463)
 
 For any generalized Theta graph $G = \Theta(L_1, \dots, L_k)$ ($k \ge 3$) with even branch lengths $L_1 \ge L_2 \ge \dots \ge L_k \ge 2$, the paper determines in closed form the minimum resistance diameter $\min \max_{u, v \in V} R_{\mathrm{eff}}(u, v; c)$ over all positive edge conductances summing to $1$.
 
@@ -40,7 +42,7 @@ The Lean 4 formalization in `lean/ThetaMinimax.lean` proves the 13 algebraic, co
 
 ## Cite as
 
-Michaël Perreault, *Exact Resistance Diameter Minimax and Phase Transition for Even Parallel Paths (Theta Graphs) Under a Unit Conductance Budget*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Exact Resistance Diameter Minimax and Phase Transition for Even Parallel Paths (Theta Graphs) Under a Unit Conductance Budget*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 
