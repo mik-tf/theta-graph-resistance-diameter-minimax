@@ -1,0 +1,20 @@
+Adversarial Boundary-Hypothesis Scan (MT-425)
+Paper: Exact Resistance Diameter Minimax and Phase Transition for Even Parallel Paths (Theta Graphs) Under a Unit Conductance Budget
+Date: 2026-12-30
+Status: PASS
+
+1. Theorem 1 (Minimax resistance diameter, budget uniqueness, classification, and phase transition):
+   - Branch count boundary k = 3: minimum k >= 3 ensures that for any distinct i != j there is at least one spectator branch l not in {i, j}, making H < T_i T_j / (T_i + T_j) and Q_i < max_{l != i} T_l strict. For k = 2 (a single even cycle C_{L_1+L_2}), Q_1 = T_2 and antipodal pairs on the same branch can tie when L_1 != L_2; thus k >= 3 is sharp.
+   - Branch length boundary L_k = 2: smallest even positive length gives M_k = 1 midpoint vertex v_{k,1} and zero non-midpoint internal vertices on branch k; verified directly on Theta(2,2,2), Theta(4,2,2), Theta(6,2,2), Theta(8,2,2), Theta(6,4,4,2), and Theta(8,2,2,2).
+   - Pythagorean phase boundary A = B (L_1^2 = sum_{i>=2} L_i^2): checked at (10, 8, 6) (100 = 64 + 36) and (6, 4, 4, 2) (36 = 16 + 16 + 4). Both formulas give S/2 = A^2 = (A+B)^2/4 and matching budgets b_1^* = 1/2, b_i^* = L_i^2 / S.
+   - Positivity boundary c_e > 0: required so every branch has finite cumulative resistance U_i = sum_{r=1}^{L_i} c_{i,r}^{-1} < infinity and harmonic potentials in (1) are uniquely defined on all of G; although deleting a single edge leaves a Theta graph connected, sending any c_e -> 0^+ breaks the positive-conductance parameterization (and sending two edges on a branch to 0 disconnects the intervening internal vertices, driving their effective resistances to infinity).
+   - Pole-tilt threshold eta_max in (0, 1): since k >= 3 guarantees every pair outside the maximizing midpoint set has strict slack below D(G) at eta = 0, continuity and convexity ensure eta_max > 0; at |eta| -> 1^-, R_eff(s, t; eta) = H / (1 - eta^2) -> infinity so eta_max <= sqrt(1 - H / D(G)) < 1 strictly.
+
+2. Theorem 2 (Hop-linear tent lower bound and uniform-branch effective resistance formula):
+   - Evenness hypothesis L_i = 2 M_i: guarantees the midpoint vertex m_i = v_{i, M_i} exists in V. Without evenness, Proposition 3 on Theta(3,3,3) shows the theorem fails strictly (13 < 27/2 and 5170/399 < 13).
+   - Fractional coordinate endpoints x, y in {0, 1} (poles s and t): Kirchhoff equations (7)-(9) hold at x = 0 and x = 1, giving R_eff(s, t) = H and R_eff(s, (j, y)) = T_j y(1-y) + H y^2.
+   - Same-branch boundary d = 0 and d = 1: formula T_i d(1-d) + H d^2 gives 0 at d = 0 and H = R_eff(s, t) at d = 1.
+
+3. Lemma 1 (Sub-half pair-maximum coupling):
+   - Weight boundary p_i <= 1/2 and k >= 2: when A <= B, L_1^2 / S <= 1/2 holds for all i; when p_1 = 1/2 (Pythagorean boundary A = B), the lemma gives max_{i != j} (T_i + T_j) >= T_{i*} + T_{j*} >= 2 sum p_i T_i, with equality if and only if T_l = T_{j*} for every l != i_* with p_l > 0 and either p_{i*} = 1/2 or T_{i*} = T_{j*} (in particular, equality holds whenever T_i = S is constant across all i).
+   - For A > B, p_1 = A^2 / S > 1/2 violates the hypothesis, matching the transition to the dominant-branch formula (A+B)^2/4 < S/2.

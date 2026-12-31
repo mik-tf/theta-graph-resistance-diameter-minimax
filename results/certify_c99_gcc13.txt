@@ -1,0 +1,21 @@
+flags: -std=c99 -Wall -Wextra -Werror -ffp-contract=off -mno-fma -fno-builtin
+FMA=0 (O0=0, O2=0)
+-O0 == -O2 (SHA256=18183ae6799d8fbee53507335b0c36add9f1e01ac191b9311eb82969f4d0e65c)
+-O0 == -O2 == sanitized (SHA256=18183ae6799d8fbee53507335b0c36add9f1e01ac191b9311eb82969f4d0e65c)
+sanitizer-mode: UBSan+ASan
+Theta(2,2,2)   regime=balanced  d0=2 pred=(6 + 0 sqrt(2))/1 actual=(6 + 0 sqrt(2))/1 pair=(0,1) PASS
+Theta(4,4,4)   regime=balanced  d0=2 pred=(24 + 0 sqrt(2))/1 actual=(24 + 0 sqrt(2))/1 pair=(1,4) PASS
+Theta(4,2,2)   regime=dominant  d0=2 pred=(6 + 4 sqrt(2))/1 actual=(6 + 4 sqrt(2))/1 pair=(1,3) PASS
+Theta(6,2,2)   regime=dominant  d0=2 pred=(11 + 6 sqrt(2))/1 actual=(11 + 6 sqrt(2))/1 pair=(2,5) PASS
+Theta(8,2,2)   regime=dominant  d0=2 pred=(18 + 8 sqrt(2))/1 actual=(18 + 8 sqrt(2))/1 pair=(3,7) PASS
+Theta(10,8,6)  regime=boundary  d0=1 pred=(100 + 0 sqrt(1))/1 actual=(100 + 0 sqrt(1))/1 pair=(4,12) PASS
+Theta(6,4,4,2) regime=boundary  d0=1 pred=(36 + 0 sqrt(1))/1 actual=(36 + 0 sqrt(1))/1 pair=(2,6) PASS
+Theta(8,2,2,2) regime=dominant  d0=3 pred=(19 + 8 sqrt(3))/1 actual=(19 + 8 sqrt(3))/1 pair=(3,7) PASS
+=== SELFTEST (MT-424 paired control vs mutants) ===
+control_6_4_4_2 regime=boundary  d0=1 pred=(36 + 0 sqrt(1))/1 actual=(36 + 0 sqrt(1))/1 pair=(2,6) PASS
+mutant_budget_shift regime=balanced  d0=2 pred=(6 + 0 sqrt(2))/1 actual=(7362 + 0 sqrt(2))/1195 pair=(1,2) MISMATCH
+mutant_sym_4_4_4 regime=balanced  d0=2 pred=(24 + 0 sqrt(2))/1 actual=(3723 + 0 sqrt(2))/154 pair=(1,4) MISMATCH
+REJECT mutant_odd_3_3_3: odd or invalid branch length L[0]=3
+ODD_CONTRAST Theta(3,3,3) uniform diam=(13/1) < S/2=(27/2) PASS
+SELFTEST_OK: control passed, all 3 mutants rejected
+ALL_CERTIFICATES_PASS

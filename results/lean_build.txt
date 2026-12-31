@@ -1,0 +1,152 @@
+⚠ [18250/18252] Built ThetaMinimax (24s)
+warning: ThetaMinimax.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ThetaMinimax.lean:331:17: This simp argument is unused:
+  Fin.val_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.val_castSucc, h1, h2, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ThetaMinimax.lean:331:31: This simp argument is unused:
+  Fin.val_castSucc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.val_succ, h1, h2, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ThetaMinimax.lean:339:19: This simp argument is unused:
+  Fin.val_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.val_castSucc, h1, hle, ite_true, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ThetaMinimax.lean:339:33: This simp argument is unused:
+  Fin.val_castSucc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.val_succ, h1, hle, ite_true, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ThetaMinimax.lean:349:19: This simp argument is unused:
+  Fin.val_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.val_castSucc, h1, hnot, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ThetaMinimax.lean:349:33: This simp argument is unused:
+  Fin.val_castSucc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.val_succ, h1, hnot, ite_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18251/18252] Ran ThetaMinimax:irArts
+warning: ThetaMinimax.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18252 jobs).
+'ThetaMinimax.subhalf_weighted_pair_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaMinimax.balanced_cauchy_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaMinimax.balanced_cauchy_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaMinimax.dominant_cauchy_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaMinimax.dominant_cauchy_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaMinimax.dominant_tail_max_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaMinimax.distinct_branch_resistance_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaMinimax.distinct_branch_resistance_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaMinimax.same_branch_resistance_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaMinimax.dirichlet_tent_energy_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaMinimax.balanced_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaMinimax.dominant_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThetaMinimax.phase_boundary_agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+{
+  "ok": true,
+  "challenge": "lean/Challenge.lean",
+  "sha256": "6a0a9cf7fa3644f8ca8e5c78ba079bbf3710808e0c29860ad67cfafd503c4e1a",
+  "lines": 115,
+  "theorems": [
+    "ThetaMinimax.subhalf_weighted_pair_max",
+    "ThetaMinimax.balanced_cauchy_lower",
+    "ThetaMinimax.balanced_cauchy_eq_iff",
+    "ThetaMinimax.dominant_cauchy_lower",
+    "ThetaMinimax.dominant_cauchy_eq_iff",
+    "ThetaMinimax.dominant_tail_max_lower",
+    "ThetaMinimax.distinct_branch_resistance_upper",
+    "ThetaMinimax.distinct_branch_resistance_eq_iff",
+    "ThetaMinimax.same_branch_resistance_upper",
+    "ThetaMinimax.dirichlet_tent_energy_exact",
+    "ThetaMinimax.balanced_attainment",
+    "ThetaMinimax.dominant_attainment",
+    "ThetaMinimax.phase_boundary_agreement"
+  ],
+  "modules": [
+    "ThetaMinimax"
+  ],
+  "axioms": {
+    "ThetaMinimax.subhalf_weighted_pair_max": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaMinimax.balanced_cauchy_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaMinimax.balanced_cauchy_eq_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaMinimax.dominant_cauchy_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaMinimax.dominant_cauchy_eq_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaMinimax.dominant_tail_max_lower": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaMinimax.distinct_branch_resistance_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaMinimax.distinct_branch_resistance_eq_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaMinimax.same_branch_resistance_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaMinimax.dirichlet_tent_energy_exact": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaMinimax.balanced_attainment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaMinimax.dominant_attainment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ThetaMinimax.phase_boundary_agreement": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": []
+}

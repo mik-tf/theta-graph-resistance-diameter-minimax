@@ -1,0 +1,31 @@
+{
+  "title": "Exact Resistance Diameter Minimax and Phase Transition for Even Parallel Paths (Theta Graphs) Under a Unit Conductance Budget",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/theta-graph-resistance-diameter-minimax",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>Let G = Theta(L_1, ..., L_k) (k &gt;= 3) be a generalized Theta graph consisting of k internally disjoint paths of even positive edge lengths L_1 &gt;= L_2 &gt;= ... &gt;= L_k &gt;= 2 joining two common poles s and t. Set A := L_1, B := sqrt(sum_{i=2}^k L_i^2), and S := A^2 + B^2. Over all positive edge-conductance allocations summing to 1, we determine the exact minimax resistance diameter min_c max_{u,v} R_eff(u, v; c). When A &lt;= B, the minimum is S/2; when A &gt;= B, the minimum is (A + B)^2 / 4. At the Pythagorean hypersurface A = B, the two regimes meet with continuous value and continuous first derivative in A, while the second derivative jumps from 1 to 1/2. In both regimes the optimal branch conductance budgets are strictly unique, and every minimizer belongs to a one-parameter half-uniform pole-tilt family sharing those budgets, with uniform conductance along every branch as the unique pole-symmetric minimizer and unique minimizer of pole-to-pole resistance among optimal allocations. An explicit calculation on Theta(3,3,3) shows that evenness is necessary. The algebraic steps are formalized in Lean 4, and an exact zero-libm C99 grounded-Laplacian certifier and high-precision Python checks accompany the proofs.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "effective resistance",
+    "resistance diameter",
+    "minimax network design",
+    "theta graphs",
+    "phase transition",
+    "Dirichlet principle"
+  ],
+  "language": "eng"
+}

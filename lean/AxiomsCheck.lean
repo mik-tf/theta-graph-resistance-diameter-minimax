@@ -1,0 +1,17 @@
+import ThetaMinimax
+
+open ThetaMinimax
+
+#print axioms ThetaMinimax.subhalf_weighted_pair_max
+#print axioms ThetaMinimax.balanced_cauchy_lower
+#print axioms ThetaMinimax.balanced_cauchy_eq_iff
+#print axioms ThetaMinimax.dominant_cauchy_lower
+#print axioms ThetaMinimax.dominant_cauchy_eq_iff
+#print axioms ThetaMinimax.dominant_tail_max_lower
+#print axioms ThetaMinimax.distinct_branch_resistance_upper
+#print axioms ThetaMinimax.distinct_branch_resistance_eq_iff
+#print axioms ThetaMinimax.same_branch_resistance_upper
+#print axioms ThetaMinimax.dirichlet_tent_energy_exact
+#print axioms ThetaMinimax.balanced_attainment
+#print axioms ThetaMinimax.dominant_attainment
+#print axioms ThetaMinimax.phase_boundary_agreement
